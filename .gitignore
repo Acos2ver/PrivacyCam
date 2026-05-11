@@ -1,0 +1,9 @@
+build/
+output/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.exe
+*.dll
+.vscode/
